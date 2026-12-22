@@ -1,0 +1,85 @@
+📊 Evolução de Relatório: Parâmetros de Campo e Data Storytelling
+
+📝 Sobre o Projeto
+
+Este projeto foi desenvolvido como parte de um desafio prático da DIO (Digital Innovation One). O objetivo principal é evoluir o relatório criado no módulo anterior, adicionando maior interatividade por meio de Parâmetros de Campo (Field Parameters) e estruturando uma página dedicada com foco em Data Storytelling, simulando uma apresentação executiva real para um cliente.
+
+🎯 Objetivos do Desafio
+
+[x] Utilizar a base e o relatório do desafio do módulo anterior.
+
+[x] Criar no mínimo dois visuais interativos utilizando parâmetros de campo.
+
+[x] Primeira visão: Parâmetro dinâmico baseado em categorias (ex: Produto, País, Segmento).
+
+[x] Segunda visão: Parâmetro dinâmico baseado em valores/métricas (ex: Vendas/Sales, Lucro/Profit, Unidades Vendidas).
+
+[x] Manter a mesma identidade visual e estilização do relatório original.
+
+[x] Desenvolver uma página com Storytelling, guiando o cliente através dos dados de forma lógica e estratégica, em vez de apenas expor gráficos soltos.
+
+🛠️ Tecnologias e Recursos Utilizados
+
+Microsoft Power BI Desktop: Modelagem, criação de medidas DAX, parâmetros de campo e construção dos dashboards.
+
+Figma / PowerPoint: (Opcional - substitua ou remova caso não tenha usado) Criação do background e prototipação do layout.
+
+Git & GitHub: Versionamento e documentação do portfólio.
+
+🚀 O que foi desenvolvido
+
+1. Parâmetros de Campo (Field Parameters)
+
+Para dar autonomia ao usuário final na análise sem poluir o dashboard com dezenas de gráficos redundantes, foram implementados dois seletores dinâmicos:
+
+Seletor de Categorias: Permite alternar rapidamente a dimensão de análise (eixo/legenda) entre diferentes perspectivas do negócio.
+
+Seletor de Métricas (Valores): Permite alternar os indicadores financeiros exibidos no visual (ex: alternar entre Sales e Profit), facilitando comparações diretas.
+
+2. Data Storytelling (Visão do Cliente)
+
+A nova página foi pensada para uma reunião de tomada de decisão, seguindo uma narrativa visual:
+
+Contexto (KPIs principais): Apresentação rápida da saúde geral do negócio no topo.
+
+Exploração Dinâmica: Área central onde os parâmetros permitem responder a perguntas de negócio em tempo real durante a apresentação.
+
+Insights / Conclusão: Destaque visual para os pontos que exigem atenção ou oportunidades de crescimento identificadas nos dados.
+
+📂 Estrutura do Repositório
+
+├── 📄 README.md                 # Documentação do projeto
+├── 📊 relatorio_final.pbix      # Arquivo principal do Power BI
+├── 🗄️ /dados                    # Base de dados utilizada (se aplicável)
+├── 🎨 /assets                   # Imagens, ícones e background do relatório
+└── 🖼️ /screenshots              # Capturas de tela das páginas do dashboard
+
+
+🖼️ Preview do Relatório
+
+(Dica: Tire um print da sua página no Power BI, salve na pasta /screenshots e descomente as linhas abaixo para exibir as imagens aqui)
+
+🔗 Links Úteis
+
+Dashboard Interativo (Power BI Service): [Inserir link de publicação na web aqui]
+
+Template no Figma: [Inserir link do Figma aqui, se houver]
+
+Repositório Original / Base: [Inserir link do repositório do expert da DIO, se fez fork]
+
+⚙️ Como Executar o Projeto
+
+Faça o download ou clone este repositório:
+
+git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+
+
+Certifique-se de ter o Power BI Desktop instalado em sua máquina.
+
+Abra o arquivo .pbix disponível na raiz do projeto.
+
+Caso necessário, atualize o caminho da fonte de dados apontando para a pasta /dados.
+
+👨‍💻 Autor
+
+Desenvolvido por Mauricio
